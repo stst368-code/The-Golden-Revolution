@@ -6,7 +6,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Introduction",
-      "audio": "media/01 - Intro.wav",
+      "audio": "media/1 - Intro.wav",
       "available": true,
       "lyrics": "",
       "words": []
