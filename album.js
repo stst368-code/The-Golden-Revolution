@@ -17,8 +17,4010 @@ window.ALBUM = {
       "audio": "media/2 - Golden Rhapsody.flac",
       "available": true,
       "lyrics": "[intro]\nIs this the real life?\nIs this just fantasy?\nCaught in a landslide\nno escape from reality\nOpen your eyes\nlook up to ma-ma and seeeee\nI'm just a poor boy\nI need no sympathy (Ooh, poor boy)\nBecause I'm easy come,\neasy go,\nlittle high,\nlittle low\nAny way the wind blows (Ooh, the wind blows)\nDoesn't really matter, to me\n...\nto me\n[verse]\nDojaa,\nI just floored a man\nPut my paws against his leg, pushed him over,\nthankfully didn't hit his head\n...\nDojaa,\nlife had just begun\nBut now I've gone and thrown my ball away\nDojaa,\noooo oo oo ooo,\ndidn't mean to make you bark\nIf I'm not back again this time tomorrow\nCarry on,\ncarry on,\nas if nothing really matters\n[instrumental]\n[verse]\nToo late, my time has come\nSends shivers down my spine, body's aching all the time\nGoodbyee, everybody, I've got to go\nGotta leave you allll behind and face the truuuth\nDoja,\nooo oo ooo (Any way the wind blows)\nI don't wanna die (Ooh)\nI sometimes wish I'd never seen that ball at all (Ooh, ooh, ooh, ooh, ooh)\n[solo]\n[verse]\nI see a little silhouetto of a dog\nlittle-pooch, little-pooch, will you do the Fandango?\nSudden noises... or high thing, very, very frightening me\n(Teddylileo) Teddylileo, (Teddylileo) Teddylileo, Teddylileo Gussie\nTerrifico (Oh-oh-oh-oh)\nBut I'm just a poor chunk, nobody loves me\nHe's just a poor chunk from a poor family\nSpare him his life from this monstrosity\nEasy come, easy go, will you let me go? (outside with you)\nMiss-Miller, no!, we will not let you go (Let him go)\nMiss-Miller, we will not let you go (Let him go)\nMiss-Miller, we will not let you go (Let me go)\nWill not let you go (Let me go)\n(Never, never, never, never, never, never let me go) Will not let you go\nOh-oh-oh-oh\nNo, no, no, no, no, no, no\nOh, d-d-doja, d-d-doja (d-d-doja, let me go)\nTeddy has a devil put aside for me,\nfor me,\nfor meeeeee\n[instrumental]\n[bridge]\nSo you think you can leave me at home?\nSo you think you can love me and leave me to diiieeee?\nOhhhhh, Doja,\ncan't do this to me, Doja\nJust gotta get out,\njust gotta get right outta here\n[instrumental]\n[outro]\n(Ooh)\n(Ooh, yeah)\n(ooh, yeah)\nPawthing really matters, anyone can see\nPawthing really matters\nPawthing really matters to meeeeeeeeeee\nAny\nway\nthe\nwind\nblows",
-      "words": [],
-      "duration": 261.793379
+      "words": [
+        {
+          "text": "Is",
+          "start": 0.166,
+          "end": 0.246,
+          "section": "intro",
+          "line": 0,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "this",
+          "start": 0.286,
+          "end": 0.466,
+          "section": "intro",
+          "line": 0,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 0.506,
+          "end": 0.606,
+          "section": "intro",
+          "line": 0,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "real",
+          "start": 0.707,
+          "end": 0.987,
+          "section": "intro",
+          "line": 0,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "life?",
+          "start": 1.107,
+          "end": 1.427,
+          "section": "intro",
+          "line": 0,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Is",
+          "start": 2.928,
+          "end": 3.069,
+          "section": "intro",
+          "line": 1,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "this",
+          "start": 3.109,
+          "end": 3.369,
+          "section": "intro",
+          "line": 1,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 3.449,
+          "end": 3.709,
+          "section": "intro",
+          "line": 1,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "fantasy?",
+          "start": 3.849,
+          "end": 5.471,
+          "section": "intro",
+          "line": 1,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Caught",
+          "start": 6.551,
+          "end": 6.892,
+          "section": "intro",
+          "line": 2,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "in",
+          "start": 6.932,
+          "end": 7.032,
+          "section": "intro",
+          "line": 2,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 7.092,
+          "end": 7.112,
+          "section": "intro",
+          "line": 2,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "landslide",
+          "start": 7.212,
+          "end": 8.513,
+          "section": "intro",
+          "line": 2,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no",
+          "start": 8.633,
+          "end": 8.813,
+          "section": "intro",
+          "line": 3,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "escape",
+          "start": 8.893,
+          "end": 9.394,
+          "section": "intro",
+          "line": 3,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "from",
+          "start": 9.454,
+          "end": 9.674,
+          "section": "intro",
+          "line": 3,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "reality",
+          "start": 9.734,
+          "end": 11.596,
+          "section": "intro",
+          "line": 3,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Open",
+          "start": 12.737,
+          "end": 13.077,
+          "section": "intro",
+          "line": 4,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "your",
+          "start": 13.117,
+          "end": 13.417,
+          "section": "intro",
+          "line": 4,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "eyes",
+          "start": 14.118,
+          "end": 14.438,
+          "section": "intro",
+          "line": 4,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "look",
+          "start": 14.598,
+          "end": 14.898,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "up",
+          "start": 14.999,
+          "end": 15.099,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 15.179,
+          "end": 15.359,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ma-ma",
+          "start": 15.559,
+          "end": 16.28,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "and",
+          "start": 16.36,
+          "end": 16.58,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "seeeee",
+          "start": 16.821,
+          "end": 17.464,
+          "section": "intro",
+          "line": 5,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I'm",
+          "start": 20.958,
+          "end": 21.138,
+          "section": "intro",
+          "line": 6,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 21.178,
+          "end": 21.358,
+          "section": "intro",
+          "line": 6,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 21.418,
+          "end": 21.458,
+          "section": "intro",
+          "line": 6,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "poor",
+          "start": 21.518,
+          "end": 21.839,
+          "section": "intro",
+          "line": 6,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "boy",
+          "start": 21.899,
+          "end": 22.279,
+          "section": "intro",
+          "line": 6,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I",
+          "start": 22.339,
+          "end": 22.399,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "need",
+          "start": 22.439,
+          "end": 22.619,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no",
+          "start": 22.659,
+          "end": 22.779,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "sympathy",
+          "start": 22.819,
+          "end": 23.399,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh,",
+          "start": 23.419,
+          "end": 23.94,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "poor",
+          "start": 24.04,
+          "end": 24.3,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "boy)",
+          "start": 24.34,
+          "end": 24.76,
+          "section": "intro",
+          "line": 7,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Because",
+          "start": 24.9,
+          "end": 25.24,
+          "section": "intro",
+          "line": 8,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I'm",
+          "start": 25.321,
+          "end": 25.461,
+          "section": "intro",
+          "line": 8,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "easy",
+          "start": 25.621,
+          "end": 26.081,
+          "section": "intro",
+          "line": 8,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "come,",
+          "start": 26.161,
+          "end": 26.481,
+          "section": "intro",
+          "line": 8,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "easy",
+          "start": 26.641,
+          "end": 26.941,
+          "section": "intro",
+          "line": 9,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go,",
+          "start": 26.981,
+          "end": 27.282,
+          "section": "intro",
+          "line": 9,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "little",
+          "start": 27.342,
+          "end": 27.622,
+          "section": "intro",
+          "line": 10,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "high,",
+          "start": 27.682,
+          "end": 28.142,
+          "section": "intro",
+          "line": 10,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "little",
+          "start": 28.162,
+          "end": 28.382,
+          "section": "intro",
+          "line": 11,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "low",
+          "start": 28.422,
+          "end": 28.782,
+          "section": "intro",
+          "line": 11,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Any",
+          "start": 28.902,
+          "end": 29.103,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "way",
+          "start": 29.163,
+          "end": 29.363,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 29.423,
+          "end": 29.523,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wind",
+          "start": 29.583,
+          "end": 29.843,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "blows",
+          "start": 29.903,
+          "end": 30.343,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh,",
+          "start": 30.944,
+          "end": 31.224,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 31.284,
+          "end": 31.404,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wind",
+          "start": 31.444,
+          "end": 31.704,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "blows)",
+          "start": 31.878,
+          "end": 32.373,
+          "section": "intro",
+          "line": 12,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Doesn't",
+          "start": 32.144,
+          "end": 32.524,
+          "section": "intro",
+          "line": 13,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "really",
+          "start": 32.564,
+          "end": 32.885,
+          "section": "intro",
+          "line": 13,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "matter,",
+          "start": 32.945,
+          "end": 33.485,
+          "section": "intro",
+          "line": 13,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 33.559,
+          "end": 33.774,
+          "section": "intro",
+          "line": 13,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 34.045,
+          "end": 36.327,
+          "section": "intro",
+          "line": 13,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "...",
+          "start": 36.327,
+          "end": 36.8148,
+          "section": "intro",
+          "line": 14,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "to",
+          "start": 36.869,
+          "end": 36.929,
+          "section": "intro",
+          "line": 15,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 36.989,
+          "end": 39.175,
+          "section": "intro",
+          "line": 15,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Dojaa,",
+          "start": 39.857,
+          "end": 40.459,
+          "section": "verse",
+          "line": 16,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I",
+          "start": 41.75,
+          "end": 41.83,
+          "section": "verse",
+          "line": 17,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 41.87,
+          "end": 42.01,
+          "section": "verse",
+          "line": 17,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "floored",
+          "start": 42.03,
+          "end": 42.31,
+          "section": "verse",
+          "line": 17,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 42.35,
+          "end": 42.39,
+          "section": "verse",
+          "line": 17,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "man",
+          "start": 42.43,
+          "end": 42.77,
+          "section": "verse",
+          "line": 17,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Put",
+          "start": 43.13,
+          "end": 43.31,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "my",
+          "start": 43.33,
+          "end": 43.45,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "paws",
+          "start": 43.511,
+          "end": 43.751,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "against",
+          "start": 43.811,
+          "end": 44.071,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "his",
+          "start": 44.111,
+          "end": 44.231,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "leg,",
+          "start": 44.271,
+          "end": 44.531,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "pushed",
+          "start": 44.591,
+          "end": 44.971,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "him",
+          "start": 45.011,
+          "end": 45.171,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "over,",
+          "start": 45.432,
+          "end": 45.692,
+          "section": "verse",
+          "line": 18,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "thankfully",
+          "start": 46.052,
+          "end": 47.012,
+          "section": "verse",
+          "line": 19,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "didn't",
+          "start": 47.533,
+          "end": 47.953,
+          "section": "verse",
+          "line": 19,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "hit",
+          "start": 48.093,
+          "end": 48.393,
+          "section": "verse",
+          "line": 19,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "his",
+          "start": 48.513,
+          "end": 48.733,
+          "section": "verse",
+          "line": 19,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "head",
+          "start": 48.813,
+          "end": 49.174,
+          "section": "verse",
+          "line": 19,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "...",
+          "start": 49.174,
+          "end": 49.61409999999999,
+          "section": "verse",
+          "line": 20,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "Dojaa,",
+          "start": 49.663,
+          "end": 50.092,
+          "section": "verse",
+          "line": 21,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "life",
+          "start": 50.45,
+          "end": 50.61,
+          "section": "verse",
+          "line": 22,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "had",
+          "start": 50.65,
+          "end": 50.75,
+          "section": "verse",
+          "line": 22,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 50.79,
+          "end": 50.97,
+          "section": "verse",
+          "line": 22,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "begun",
+          "start": 51.01,
+          "end": 51.41,
+          "section": "verse",
+          "line": 22,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "But",
+          "start": 51.53,
+          "end": 51.851,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "now",
+          "start": 51.911,
+          "end": 52.251,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I've",
+          "start": 52.411,
+          "end": 52.591,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "gone",
+          "start": 52.651,
+          "end": 53.031,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "and",
+          "start": 53.091,
+          "end": 53.211,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "thrown",
+          "start": 53.291,
+          "end": 53.651,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "my",
+          "start": 53.751,
+          "end": 54.031,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ball",
+          "start": 54.091,
+          "end": 54.511,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "away",
+          "start": 54.591,
+          "end": 54.972,
+          "section": "verse",
+          "line": 23,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Dojaa,",
+          "start": 55.253,
+          "end": 55.836,
+          "section": "verse",
+          "line": 24,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "oooo",
+          "start": 55.836,
+          "end": 56.11635,
+          "section": "verse",
+          "line": 25,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "oo",
+          "start": 56.1475,
+          "end": 56.42785000000001,
+          "section": "verse",
+          "line": 25,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "oo",
+          "start": 56.459,
+          "end": 57.062,
+          "section": "verse",
+          "line": 25,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooo,",
+          "start": 57.062,
+          "end": 57.719899999999996,
+          "section": "verse",
+          "line": 25,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "didn't",
+          "start": 57.793,
+          "end": 58.073,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "mean",
+          "start": 58.133,
+          "end": 58.313,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 58.353,
+          "end": 58.433,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "make",
+          "start": 58.513,
+          "end": 58.773,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 58.833,
+          "end": 59.013,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "bark",
+          "start": 59.073,
+          "end": 59.533,
+          "section": "verse",
+          "line": 26,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "If",
+          "start": 60.193,
+          "end": 60.313,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I'm",
+          "start": 60.373,
+          "end": 60.514,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 60.534,
+          "end": 60.674,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "back",
+          "start": 60.714,
+          "end": 60.914,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "again",
+          "start": 60.974,
+          "end": 61.194,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "this",
+          "start": 61.234,
+          "end": 61.394,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "time",
+          "start": 61.434,
+          "end": 61.734,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "tomorrow",
+          "start": 61.814,
+          "end": 62.834,
+          "section": "verse",
+          "line": 27,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Carry",
+          "start": 62.914,
+          "end": 63.735,
+          "section": "verse",
+          "line": 28,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "on,",
+          "start": 63.755,
+          "end": 63.815,
+          "section": "verse",
+          "line": 28,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "carry",
+          "start": 63.995,
+          "end": 64.415,
+          "section": "verse",
+          "line": 29,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "on,",
+          "start": 64.795,
+          "end": 64.915,
+          "section": "verse",
+          "line": 29,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "as",
+          "start": 65.595,
+          "end": 65.695,
+          "section": "verse",
+          "line": 30,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "if",
+          "start": 65.775,
+          "end": 65.855,
+          "section": "verse",
+          "line": 30,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "nothing",
+          "start": 65.915,
+          "end": 66.216,
+          "section": "verse",
+          "line": 30,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "really",
+          "start": 66.276,
+          "end": 66.576,
+          "section": "verse",
+          "line": 30,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "matters",
+          "start": 66.656,
+          "end": 72.078,
+          "section": "verse",
+          "line": 30,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Too",
+          "start": 72.378,
+          "end": 72.718,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "late,",
+          "start": 72.778,
+          "end": 73.058,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "my",
+          "start": 73.482,
+          "end": 73.722,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "time",
+          "start": 73.802,
+          "end": 74.142,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "has",
+          "start": 74.202,
+          "end": 74.402,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "come",
+          "start": 74.522,
+          "end": 74.822,
+          "section": "verse",
+          "line": 31,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Sends",
+          "start": 74.885,
+          "end": 75.158,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "shivers",
+          "start": 75.242,
+          "end": 75.943,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "down",
+          "start": 75.983,
+          "end": 76.303,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "my",
+          "start": 76.363,
+          "end": 76.623,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "spine,",
+          "start": 76.643,
+          "end": 77.123,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "body's",
+          "start": 77.443,
+          "end": 78.183,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "aching",
+          "start": 78.363,
+          "end": 78.863,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "all",
+          "start": 79.064,
+          "end": 79.244,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 79.284,
+          "end": 79.464,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "time",
+          "start": 79.564,
+          "end": 80.064,
+          "section": "verse",
+          "line": 32,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Goodbyee,",
+          "start": 80.126,
+          "end": 80.705,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "everybody,",
+          "start": 80.804,
+          "end": 81.404,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I've",
+          "start": 81.544,
+          "end": 81.744,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "got",
+          "start": 81.784,
+          "end": 82.084,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 82.124,
+          "end": 82.404,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 82.484,
+          "end": 82.825,
+          "section": "verse",
+          "line": 33,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Gotta",
+          "start": 82.865,
+          "end": 83.165,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "leave",
+          "start": 83.225,
+          "end": 83.585,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 83.625,
+          "end": 83.905,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "allll",
+          "start": 83.905,
+          "end": 84.481,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "behind",
+          "start": 84.545,
+          "end": 84.985,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "and",
+          "start": 85.225,
+          "end": 85.325,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "face",
+          "start": 85.385,
+          "end": 85.685,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 85.765,
+          "end": 85.845,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "truuuth",
+          "start": 85.905,
+          "end": 86.307,
+          "section": "verse",
+          "line": 34,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Doja,",
+          "start": 86.448,
+          "end": 87.05,
+          "section": "verse",
+          "line": 35,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooo",
+          "start": 87.211,
+          "end": 87.592,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "oo",
+          "start": 87.613,
+          "end": 87.713,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooo",
+          "start": 87.713,
+          "end": 89.9576,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "(Any",
+          "start": 84.116,
+          "end": 84.497,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "way",
+          "start": 84.517,
+          "end": 84.597,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 88.866,
+          "end": 88.986,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wind",
+          "start": 89.046,
+          "end": 89.326,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "blows)",
+          "start": 89.366,
+          "end": 90.047,
+          "section": "verse",
+          "line": 36,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I",
+          "start": 90.207,
+          "end": 90.267,
+          "section": "verse",
+          "line": 37,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "don't",
+          "start": 90.287,
+          "end": 90.467,
+          "section": "verse",
+          "line": 37,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wanna",
+          "start": 90.507,
+          "end": 91.007,
+          "section": "verse",
+          "line": 37,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "die",
+          "start": 91.047,
+          "end": 91.527,
+          "section": "verse",
+          "line": 37,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh)",
+          "start": 90.087,
+          "end": 90.468,
+          "section": "verse",
+          "line": 37,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I",
+          "start": 91.707,
+          "end": 91.827,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "sometimes",
+          "start": 91.907,
+          "end": 92.587,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wish",
+          "start": 92.647,
+          "end": 92.827,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I'd",
+          "start": 92.887,
+          "end": 93.007,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "never",
+          "start": 93.047,
+          "end": 93.287,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "seen",
+          "start": 93.367,
+          "end": 93.668,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "that",
+          "start": 93.748,
+          "end": 93.988,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ball",
+          "start": 94.108,
+          "end": 94.548,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "at",
+          "start": 94.628,
+          "end": 94.688,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "all",
+          "start": 95.268,
+          "end": 95.488,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh,",
+          "start": 90.488,
+          "end": 91.029,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooh,",
+          "start": 95.968,
+          "end": 101.43,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooh,",
+          "start": 101.87,
+          "end": 102.51,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooh,",
+          "start": 102.751,
+          "end": 106.841,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "ooh)",
+          "start": 117.378,
+          "end": 118.56,
+          "section": "verse",
+          "line": 38,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I",
+          "start": 118.53,
+          "end": 118.59,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "see",
+          "start": 118.67,
+          "end": 118.931,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 118.991,
+          "end": 119.051,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "little",
+          "start": 119.111,
+          "end": 119.371,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "silhouetto",
+          "start": 119.452,
+          "end": 120.193,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "of",
+          "start": 120.313,
+          "end": 120.433,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 120.473,
+          "end": 120.493,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "dog",
+          "start": 120.594,
+          "end": 121.275,
+          "section": "verse",
+          "line": 39,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "little-pooch,",
+          "start": 121.356,
+          "end": 122.046,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "little-pooch,",
+          "start": 122.127,
+          "end": 122.817,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "will",
+          "start": 122.857,
+          "end": 123.058,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 123.078,
+          "end": 123.198,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "do",
+          "start": 123.238,
+          "end": 123.418,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 123.458,
+          "end": 123.559,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Fandango?",
+          "start": 123.659,
+          "end": 124.66,
+          "section": "verse",
+          "line": 40,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Sudden",
+          "start": 125.161,
+          "end": 125.562,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "noises...",
+          "start": 125.622,
+          "end": 126.504,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "or",
+          "start": 126.644,
+          "end": 126.744,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "high",
+          "start": 126.804,
+          "end": 127.085,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "thing,",
+          "start": 127.145,
+          "end": 127.505,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "very,",
+          "start": 127.585,
+          "end": 127.906,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "very",
+          "start": 127.966,
+          "end": 128.267,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "frightening",
+          "start": 128.367,
+          "end": 129.068,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 129.188,
+          "end": 129.368,
+          "section": "verse",
+          "line": 41,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Teddylileo)",
+          "start": 127.338,
+          "end": 127.879,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Teddylileo,",
+          "start": 129.89,
+          "end": 130.954,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Teddylileo)",
+          "start": 127.899,
+          "end": 128.38,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Teddylileo,",
+          "start": 130.994,
+          "end": 132.038,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Teddylileo",
+          "start": 132.138,
+          "end": 132.981,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Gussie",
+          "start": 135.492,
+          "end": 135.892,
+          "section": "verse",
+          "line": 42,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Terrifico",
+          "start": 136.032,
+          "end": 136.832,
+          "section": "verse",
+          "line": 43,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Oh-oh-oh-oh)",
+          "start": 134.853,
+          "end": 135.435,
+          "section": "verse",
+          "line": 43,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "But",
+          "start": 138.873,
+          "end": 139.033,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "I'm",
+          "start": 139.093,
+          "end": 139.193,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 139.213,
+          "end": 139.373,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 139.453,
+          "end": 139.514,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "poor",
+          "start": 139.554,
+          "end": 139.834,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "chunk,",
+          "start": 139.894,
+          "end": 140.234,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "nobody",
+          "start": 140.314,
+          "end": 140.834,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "loves",
+          "start": 140.914,
+          "end": 141.334,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 141.434,
+          "end": 141.854,
+          "section": "verse",
+          "line": 44,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "He's",
+          "start": 141.955,
+          "end": 142.115,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 142.155,
+          "end": 142.315,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 142.395,
+          "end": 142.435,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "poor",
+          "start": 142.475,
+          "end": 142.775,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "chunk",
+          "start": 142.835,
+          "end": 143.135,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "from",
+          "start": 143.215,
+          "end": 143.415,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 143.515,
+          "end": 143.575,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "poor",
+          "start": 143.615,
+          "end": 143.895,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "family",
+          "start": 143.975,
+          "end": 144.576,
+          "section": "verse",
+          "line": 45,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Spare",
+          "start": 144.656,
+          "end": 145.076,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "him",
+          "start": 145.116,
+          "end": 145.256,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "his",
+          "start": 145.276,
+          "end": 145.361,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "life",
+          "start": 145.476,
+          "end": 145.736,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "from",
+          "start": 145.796,
+          "end": 145.976,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "this",
+          "start": 145.996,
+          "end": 146.136,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "monstrosity",
+          "start": 146.216,
+          "end": 147.457,
+          "section": "verse",
+          "line": 46,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Easy",
+          "start": 147.717,
+          "end": 148.017,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "come,",
+          "start": 148.057,
+          "end": 148.437,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "easy",
+          "start": 148.497,
+          "end": 148.757,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go,",
+          "start": 148.797,
+          "end": 149.097,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "will",
+          "start": 149.157,
+          "end": 149.318,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 149.358,
+          "end": 149.478,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 149.518,
+          "end": 149.678,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 149.698,
+          "end": 149.818,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go?",
+          "start": 149.878,
+          "end": 150.178,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(outside",
+          "start": 148.048,
+          "end": 149.112,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "with",
+          "start": 149.153,
+          "end": 149.333,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you)",
+          "start": 149.353,
+          "end": 149.454,
+          "section": "verse",
+          "line": 47,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Miss-Miller,",
+          "start": 150.626,
+          "end": 151.31799999999998,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no!,",
+          "start": 151.378,
+          "end": 151.679,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "we",
+          "start": 151.739,
+          "end": 152.019,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "will",
+          "start": 152.079,
+          "end": 152.259,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 152.299,
+          "end": 152.439,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 152.459,
+          "end": 152.619,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 152.639,
+          "end": 152.779,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 152.839,
+          "end": 153.099,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Let",
+          "start": 153.199,
+          "end": 153.36,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "him",
+          "start": 153.4,
+          "end": 153.52,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 153.58,
+          "end": 153.9,
+          "section": "verse",
+          "line": 48,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Miss-Miller,",
+          "start": 153.18,
+          "end": 154.133,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "we",
+          "start": 154.7,
+          "end": 155,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "will",
+          "start": 155.04,
+          "end": 155.221,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 155.261,
+          "end": 155.401,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 155.421,
+          "end": 155.561,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 155.601,
+          "end": 155.741,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 155.781,
+          "end": 156.061,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Let",
+          "start": 154.191,
+          "end": 154.532,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "him",
+          "start": 154.552,
+          "end": 154.673,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 154.713,
+          "end": 154.873,
+          "section": "verse",
+          "line": 49,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Miss-Miller,",
+          "start": 156.122,
+          "end": 156.934,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "we",
+          "start": 157.642,
+          "end": 157.922,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "will",
+          "start": 157.962,
+          "end": 158.142,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 158.182,
+          "end": 158.322,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 158.342,
+          "end": 158.482,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 158.522,
+          "end": 158.662,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 158.702,
+          "end": 158.983,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Let",
+          "start": 154.893,
+          "end": 154.994,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 155.054,
+          "end": 155.214,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 155.255,
+          "end": 155.375,
+          "section": "verse",
+          "line": 50,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Will",
+          "start": 159.063,
+          "end": 159.404,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 159.445,
+          "end": 160.87,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 160.93,
+          "end": 161.09,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 161.11,
+          "end": 161.291,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 161.311,
+          "end": 161.452,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Let",
+          "start": 160.944,
+          "end": 161.084,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 161.104,
+          "end": 161.144,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 161.157,
+          "end": 161.284,
+          "section": "verse",
+          "line": 51,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Never,",
+          "start": 161.304,
+          "end": 161.624,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "never,",
+          "start": 161.664,
+          "end": 161.984,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "never,",
+          "start": 162.024,
+          "end": 162.344,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "never,",
+          "start": 162.384,
+          "end": 162.825,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "never,",
+          "start": 162.825,
+          "end": 162.834,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "never",
+          "start": 162.83499999999998,
+          "end": 162.844,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "let",
+          "start": 162.845,
+          "end": 163.065,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 163.125,
+          "end": 163.805,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 163.865,
+          "end": 164.065,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Will",
+          "start": 161.472,
+          "end": 161.692,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "not",
+          "start": 164.245,
+          "end": 164.505,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 164.606,
+          "end": 164.846,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 164.906,
+          "end": 165.106,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go",
+          "start": 165.146,
+          "end": 170.409,
+          "section": "verse",
+          "line": 52,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Oh-oh-oh-oh",
+          "start": 170.409,
+          "end": 170.44500000000002,
+          "section": "verse",
+          "line": 53,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "No,",
+          "start": 170.449,
+          "end": 170.589,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no,",
+          "start": 170.629,
+          "end": 170.789,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no,",
+          "start": 170.809,
+          "end": 170.969,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no,",
+          "start": 171.009,
+          "end": 171.149,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no,",
+          "start": 171.189,
+          "end": 171.489,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no,",
+          "start": 171.529,
+          "end": 171.869,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "no",
+          "start": 171.909,
+          "end": 172.21,
+          "section": "verse",
+          "line": 54,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Oh,",
+          "start": 173.993,
+          "end": 176.478,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "d-d-doja,",
+          "start": 176.939,
+          "end": 177.68,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "d-d-doja",
+          "start": 177.7,
+          "end": 178.161,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(d-d-doja,",
+          "start": 170.3,
+          "end": 170.981,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "let",
+          "start": 178.811,
+          "end": 178.951,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 178.992,
+          "end": 179.132,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "go)",
+          "start": 179.172,
+          "end": 179.772,
+          "section": "verse",
+          "line": 55,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Teddy",
+          "start": 179.872,
+          "end": 180.232,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "has",
+          "start": 180.272,
+          "end": 180.493,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "a",
+          "start": 180.573,
+          "end": 180.613,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "devil",
+          "start": 180.653,
+          "end": 180.973,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "put",
+          "start": 181.013,
+          "end": 181.233,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "aside",
+          "start": 181.293,
+          "end": 182.034,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "for",
+          "start": 182.174,
+          "end": 182.534,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me,",
+          "start": 182.614,
+          "end": 182.854,
+          "section": "verse",
+          "line": 56,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "for",
+          "start": 184.055,
+          "end": 184.395,
+          "section": "verse",
+          "line": 57,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me,",
+          "start": 184.476,
+          "end": 184.696,
+          "section": "verse",
+          "line": 57,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "for",
+          "start": 185.516,
+          "end": 185.877,
+          "section": "verse",
+          "line": 58,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "meeeeee",
+          "start": 185.877,
+          "end": 188.5428,
+          "section": "verse",
+          "line": 58,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "So",
+          "start": 188.839,
+          "end": 189.499,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 189.599,
+          "end": 190.24,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "think",
+          "start": 190.32,
+          "end": 190.96,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 191.04,
+          "end": 191.32,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "can",
+          "start": 191.401,
+          "end": 191.701,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "leave",
+          "start": 191.761,
+          "end": 192.481,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 192.561,
+          "end": 192.842,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "at",
+          "start": 193.102,
+          "end": 193.242,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "home?",
+          "start": 193.282,
+          "end": 193.688,
+          "section": "bridge",
+          "line": 59,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "So",
+          "start": 194.683,
+          "end": 195.323,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 195.524,
+          "end": 196.024,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "think",
+          "start": 196.224,
+          "end": 196.885,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "you",
+          "start": 196.965,
+          "end": 197.245,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "can",
+          "start": 197.325,
+          "end": 197.565,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "love",
+          "start": 197.685,
+          "end": 197.945,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 197.965,
+          "end": 198.105,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "and",
+          "start": 198.206,
+          "end": 198.306,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "leave",
+          "start": 198.406,
+          "end": 198.606,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me",
+          "start": 198.646,
+          "end": 198.766,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 198.806,
+          "end": 199.066,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "diiieeee?",
+          "start": 199.186,
+          "end": 200.671,
+          "section": "bridge",
+          "line": 60,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Ohhhhh,",
+          "start": 200.671,
+          "end": 203.1712,
+          "section": "bridge",
+          "line": 61,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": true
+        },
+        {
+          "text": "Doja,",
+          "start": 203.449,
+          "end": 204.05,
+          "section": "bridge",
+          "line": 61,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "can't",
+          "start": 205.43,
+          "end": 205.77,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "do",
+          "start": 205.83,
+          "end": 205.971,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "this",
+          "start": 206.011,
+          "end": 206.171,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 206.211,
+          "end": 206.351,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "me,",
+          "start": 206.391,
+          "end": 206.531,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Doja",
+          "start": 206.571,
+          "end": 207.172,
+          "section": "bridge",
+          "line": 62,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Just",
+          "start": 208.173,
+          "end": 208.353,
+          "section": "bridge",
+          "line": 63,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "gotta",
+          "start": 208.393,
+          "end": 208.713,
+          "section": "bridge",
+          "line": 63,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "get",
+          "start": 208.773,
+          "end": 209.334,
+          "section": "bridge",
+          "line": 63,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "out,",
+          "start": 209.494,
+          "end": 209.654,
+          "section": "bridge",
+          "line": 63,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "just",
+          "start": 211.095,
+          "end": 211.296,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "gotta",
+          "start": 211.316,
+          "end": 211.676,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "get",
+          "start": 211.716,
+          "end": 211.956,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "right",
+          "start": 212.056,
+          "end": 212.457,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "outta",
+          "start": 212.622,
+          "end": 212.869,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "here",
+          "start": 212.977,
+          "end": 213.918,
+          "section": "bridge",
+          "line": 64,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh)",
+          "start": 211.127,
+          "end": 211.287,
+          "section": "outro",
+          "line": 65,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(Ooh,",
+          "start": 211.307,
+          "end": 211.547,
+          "section": "outro",
+          "line": 66,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "yeah)",
+          "start": 225.56,
+          "end": 226.1,
+          "section": "outro",
+          "line": 66,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "(ooh,",
+          "start": 227.441,
+          "end": 227.681,
+          "section": "outro",
+          "line": 67,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "yeah)",
+          "start": 235.847,
+          "end": 238.735,
+          "section": "outro",
+          "line": 67,
+          "vocal_lane": "secondary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Pawthing",
+          "start": 213.958,
+          "end": 226.153,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "really",
+          "start": 227.435,
+          "end": 228.056,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "matters,",
+          "start": 231.073,
+          "end": 231.354,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "anyone",
+          "start": 240.146,
+          "end": 240.647,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "can",
+          "start": 240.707,
+          "end": 240.867,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "see",
+          "start": 240.967,
+          "end": 241.568,
+          "section": "outro",
+          "line": 68,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Pawthing",
+          "start": 241.568,
+          "end": 242.012,
+          "section": "outro",
+          "line": 69,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "really",
+          "start": 242.053,
+          "end": 242.335,
+          "section": "outro",
+          "line": 69,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "matters",
+          "start": 242.416,
+          "end": 242.759,
+          "section": "outro",
+          "line": 69,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Pawthing",
+          "start": 242.8,
+          "end": 243.345,
+          "section": "outro",
+          "line": 70,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "really",
+          "start": 243.49,
+          "end": 243.83,
+          "section": "outro",
+          "line": 70,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "matters",
+          "start": 243.91,
+          "end": 244.511,
+          "section": "outro",
+          "line": 70,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "to",
+          "start": 244.611,
+          "end": 245.192,
+          "section": "outro",
+          "line": 70,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "meeeeeeeeeee",
+          "start": 245.372,
+          "end": 250.357,
+          "section": "outro",
+          "line": 70,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "Any",
+          "start": 250.437,
+          "end": 250.557,
+          "section": "outro",
+          "line": 71,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "way",
+          "start": 253.261,
+          "end": 253.601,
+          "section": "outro",
+          "line": 72,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "the",
+          "start": 254.722,
+          "end": 255.042,
+          "section": "outro",
+          "line": 73,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "wind",
+          "start": 256.204,
+          "end": 256.724,
+          "section": "outro",
+          "line": 74,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        },
+        {
+          "text": "blows",
+          "start": 257.825,
+          "end": 258.366,
+          "section": "outro",
+          "line": 75,
+          "vocal_lane": "primary",
+          "omitted": false,
+          "estimated": false
+        }
+      ],
+      "duration": 261.793379,
+      "timingStatus": "draft"
     },
     {
       "kind": "narration",
