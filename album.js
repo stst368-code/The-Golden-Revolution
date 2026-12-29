@@ -6,7 +6,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Introduction",
-      "audio": "media/1 - Intro.wav",
+      "audio": "media/01 - Intro.wav",
       "available": false,
       "lyrics": "",
       "words": []
@@ -23,7 +23,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Interlude",
-      "audio": "media/3 - Inter.wav",
+      "audio": "media/03 - Inter.wav",
       "available": false,
       "lyrics": "",
       "words": []
@@ -40,7 +40,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Interlude",
-      "audio": "media/5 - Inter.wav",
+      "audio": "media/05 - Inter.wav",
       "available": false,
       "lyrics": "",
       "words": []
@@ -57,7 +57,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Interlude",
-      "audio": "media/7 - Inter.wav",
+      "audio": "media/07 - Inter.wav",
       "available": false,
       "lyrics": "",
       "words": []
@@ -74,7 +74,7 @@ window.ALBUM = {
     {
       "kind": "narration",
       "title": "Interlude",
-      "audio": "media/9 - Inter.wav",
+      "audio": "media/09 - Inter.wav",
       "available": false,
       "lyrics": "",
       "words": []
