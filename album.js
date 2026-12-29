@@ -7,7 +7,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Introduction",
       "audio": "media/01 - Intro.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -24,7 +24,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/03 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -41,7 +41,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/05 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -58,7 +58,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/07 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -75,7 +75,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/09 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -92,7 +92,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/11 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -109,7 +109,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/13 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -126,7 +126,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/15 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -143,7 +143,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/17 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -160,7 +160,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/19 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -177,7 +177,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/21 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -194,7 +194,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/23 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -211,7 +211,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/25 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -228,7 +228,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/27 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -245,7 +245,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/29 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -262,7 +262,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/31 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -279,7 +279,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/33 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -296,7 +296,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/35 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -313,7 +313,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/37 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -330,7 +330,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/39 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
@@ -347,7 +347,7 @@ window.ALBUM = {
       "kind": "narration",
       "title": "Interlude",
       "audio": "media/41 - Inter.wav",
-      "available": false,
+      "available": true,
       "lyrics": "",
       "words": []
     },
