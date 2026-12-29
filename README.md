@@ -1,10 +1,10 @@
 # The Golden Revolution
 
-A standalone static digital album. No GBR services, cloud database, external scripts, analytics, censorship, accounts or DJ. The initial version contains the artwork, album order and untimed supplied lyrics; no placeholder audio is fabricated.
+A standalone static digital album. No GBR services, cloud database, external scripts, analytics, censorship, accounts or DJ. The album contains all 21 song recordings, the artwork, definitive order and supplied lyrics. Narration slots remain placeholders until the WAVs arrive; no placeholder audio is fabricated.
 
 ## Add the recordings
 
-Put the following files inside `media/`. Keep the exact names. Song selection does not automatically skip missing recordings. Use the final mastered files if available, not an earlier mix.
+Put the following files inside `media/`. Keep the exact names. Preview playback skips missing narration only. Once the WAVs are added, the original alternating sequence plays continuously. Use the final mastered files if available, not an earlier mix.
 
 - `1 - Intro.wav`
 - `2 - Golden Rhapsody.flac`
@@ -52,6 +52,8 @@ Put the following files inside `media/`. Keep the exact names. Song selection do
 With Python and FFmpeg installed locally, run `python tools/prepare_media.py` to detect audio and measure durations. Use `python tools/prepare_media.py --require-complete` before the final upload.
 
 ## Align lyrics
+
+On a local machine with the existing alignment environment, use `python tools/align_album.py --output work/album-alignments --device cuda` to process the songs in one batch, or add `--draft-only` to generate untimed, checksum-bound lyric drafts without model execution. To process individual recordings, repeat `--slot N`.
 
 The standalone `tools/align.py` CLI uses the existing local WhisperX / Demucs alignment dependencies; no automatic model downloads unless explicitly enabled. Export a song's supplied lyrics as text, then run `python tools/align.py "media/2 - Golden Rhapsody.flac" lyrics.txt --output work/2`. The manual `tools/editor.html` can review and approve the resulting word timing. Save approved sidecars as playback slot numbers (e.g. `2.json`) in a local folder; import with `python tools/prepare_media.py --timings path/to/approved`. The source checksum must match the actual media file. Do not commit intermediate stems or work directories. Narration can optionally be aligned using the same workflow with its transcript.
 
