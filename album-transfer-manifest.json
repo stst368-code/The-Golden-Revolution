@@ -1,0 +1,276 @@
+[
+  {
+    "slot": 2,
+    "filename": "2 - Golden Rhapsody.flac",
+    "size_bytes": 26460727,
+    "sha256": "8e3b461ec0a84d5914db7a367cfab6de86fb523c46538574e24a3934a451fb1d",
+    "duration": 261.793379,
+    "parts": [
+      "album-transfer/02/000.part",
+      "album-transfer/02/001.part",
+      "album-transfer/02/002.part",
+      "album-transfer/02/003.part",
+      "album-transfer/02/004.part"
+    ]
+  },
+  {
+    "slot": 4,
+    "filename": "4 - Dogtushya.flac",
+    "size_bytes": 26153528,
+    "sha256": "6bb03d42d13fbdf008edcd21dec3fa92b68ccc32465bcdc0df45db57de9fa7a8",
+    "duration": 234.196463,
+    "parts": [
+      "album-transfer/04/000.part",
+      "album-transfer/04/001.part",
+      "album-transfer/04/002.part",
+      "album-transfer/04/003.part",
+      "album-transfer/04/004.part"
+    ]
+  },
+  {
+    "slot": 6,
+    "filename": "6 - Chasing Treats.flac",
+    "size_bytes": 17319446,
+    "sha256": "740890c61770e34990ed100e2d6ed86343b6c1ab1e72aa6514d4dcebdb2729c5",
+    "duration": 157.675102,
+    "parts": [
+      "album-transfer/06/000.part",
+      "album-transfer/06/001.part",
+      "album-transfer/06/002.part"
+    ]
+  },
+  {
+    "slot": 8,
+    "filename": "8 - Pity Pawty.flac",
+    "size_bytes": 27910390,
+    "sha256": "c7a0aae3adcf36c7fc78cdba95c20e1d3ae938e8f5efcb38de3807903ee24ab7",
+    "duration": 251.239909,
+    "parts": [
+      "album-transfer/08/000.part",
+      "album-transfer/08/001.part",
+      "album-transfer/08/002.part",
+      "album-transfer/08/003.part",
+      "album-transfer/08/004.part"
+    ]
+  },
+  {
+    "slot": 10,
+    "filename": "10 - Sixteen Treats.flac",
+    "size_bytes": 21963377,
+    "sha256": "6bfe817afd3abb037b20b3e21aa43c8c5f14facede32af2e9b754fbc985ae1a8",
+    "duration": 199.958639,
+    "parts": [
+      "album-transfer/10/000.part",
+      "album-transfer/10/001.part",
+      "album-transfer/10/002.part",
+      "album-transfer/10/003.part"
+    ]
+  },
+  {
+    "slot": 12,
+    "filename": "12 - Paws On Your Nightstand.flac",
+    "size_bytes": 22083934,
+    "sha256": "e72f4a6154c5b3a73fb4349294df89739537564a44359ed942a2bb0e70330c1c",
+    "duration": 208.108844,
+    "parts": [
+      "album-transfer/12/000.part",
+      "album-transfer/12/001.part",
+      "album-transfer/12/002.part",
+      "album-transfer/12/003.part"
+    ]
+  },
+  {
+    "slot": 14,
+    "filename": "14 - The Gremlin Of The Opera.flac",
+    "size_bytes": 26213559,
+    "sha256": "e6e49848db1cceacd48d1e39763f41c80d9c99e2beace01812b1b1f4ba7d39ce",
+    "duration": 231.955737,
+    "parts": [
+      "album-transfer/14/000.part",
+      "album-transfer/14/001.part",
+      "album-transfer/14/002.part",
+      "album-transfer/14/003.part",
+      "album-transfer/14/004.part"
+    ]
+  },
+  {
+    "slot": 16,
+    "filename": "16 - Know Thy Hedge.flac",
+    "size_bytes": 25382539,
+    "sha256": "8c51f64ecc30a48937d9842101ea60bb61f08685b79f4ac1a4c7f2dfff65757c",
+    "duration": 243.391565,
+    "parts": [
+      "album-transfer/16/000.part",
+      "album-transfer/16/001.part",
+      "album-transfer/16/002.part",
+      "album-transfer/16/003.part",
+      "album-transfer/16/004.part"
+    ]
+  },
+  {
+    "slot": 18,
+    "filename": "18 - New Mills New Mills.flac",
+    "size_bytes": 17814325,
+    "sha256": "8bc76eba5fc4136e6636941cdf73f6890fe338064ada1bcec0347b4c13875c16",
+    "duration": 190.949297,
+    "parts": [
+      "album-transfer/18/000.part",
+      "album-transfer/18/001.part",
+      "album-transfer/18/002.part"
+    ]
+  },
+  {
+    "slot": 20,
+    "filename": "20 - Moses Supposes.flac",
+    "size_bytes": 29032807,
+    "sha256": "ca75e0e72332164a01e7ffd3c067ab7ba40d2cd0f30457a3aa8608fa65ab8045",
+    "duration": 282.470748,
+    "parts": [
+      "album-transfer/20/000.part",
+      "album-transfer/20/001.part",
+      "album-transfer/20/002.part",
+      "album-transfer/20/003.part",
+      "album-transfer/20/004.part"
+    ]
+  },
+  {
+    "slot": 22,
+    "filename": "22 - Mrs Gremlin.flac",
+    "size_bytes": 21186798,
+    "sha256": "e3803a7683be3aca5c951444ec3796427d62c5866a9143452b58f25d2fe7512a",
+    "duration": 209.235011,
+    "parts": [
+      "album-transfer/22/000.part",
+      "album-transfer/22/001.part",
+      "album-transfer/22/002.part",
+      "album-transfer/22/003.part"
+    ]
+  },
+  {
+    "slot": 24,
+    "filename": "24 - The Endless Game.flac",
+    "size_bytes": 14104196,
+    "sha256": "f0517c4bcc2d6a687126f816caab9dd190375ba37dfec03bd89e9160e0f64996",
+    "duration": 137.148662,
+    "parts": [
+      "album-transfer/24/000.part",
+      "album-transfer/24/001.part",
+      "album-transfer/24/002.part"
+    ]
+  },
+  {
+    "slot": 26,
+    "filename": "26 - If I Were A BamBam.flac",
+    "size_bytes": 25629414,
+    "sha256": "8e56f1a2531c4693d01a85eb2a599771d1c9c99550cbe61f51aaade3def23837",
+    "duration": 247.153197,
+    "parts": [
+      "album-transfer/26/000.part",
+      "album-transfer/26/001.part",
+      "album-transfer/26/002.part",
+      "album-transfer/26/003.part",
+      "album-transfer/26/004.part"
+    ]
+  },
+  {
+    "slot": 28,
+    "filename": "28 - The Ball Beyond The Gate.flac",
+    "size_bytes": 25840944,
+    "sha256": "9e7f35ce84e386525542e4d227c3d086e196384e0de85faa64f916515d77f52f",
+    "duration": 261.596009,
+    "parts": [
+      "album-transfer/28/000.part",
+      "album-transfer/28/001.part",
+      "album-transfer/28/002.part",
+      "album-transfer/28/003.part",
+      "album-transfer/28/004.part"
+    ]
+  },
+  {
+    "slot": 30,
+    "filename": "30 - Goldens Are Forever.flac",
+    "size_bytes": 16854066,
+    "sha256": "02f39dbf6ac583a9116daaf9f26ae6292d3faa83e298559cf890315588aa7a38",
+    "duration": 159.997098,
+    "parts": [
+      "album-transfer/30/000.part",
+      "album-transfer/30/001.part",
+      "album-transfer/30/002.part"
+    ]
+  },
+  {
+    "slot": 32,
+    "filename": "32 - Gangster of Fluff.flac",
+    "size_bytes": 18860062,
+    "sha256": "2fea73bcfc60fc19ab7854711f56d11200e3f208a4d89bbb210b600a9acbe0ed",
+    "duration": 165.198367,
+    "parts": [
+      "album-transfer/32/000.part",
+      "album-transfer/32/001.part",
+      "album-transfer/32/002.part"
+    ]
+  },
+  {
+    "slot": 34,
+    "filename": "34 - Smooth Pawterator.flac",
+    "size_bytes": 15797469,
+    "sha256": "5cc7e90e157288f7d5025efacd6ed407606ddc99a3478bcd7116864c69c13147",
+    "duration": 156.154195,
+    "parts": [
+      "album-transfer/34/000.part",
+      "album-transfer/34/001.part",
+      "album-transfer/34/002.part"
+    ]
+  },
+  {
+    "slot": 36,
+    "filename": "36 - Bam Bam.flac",
+    "size_bytes": 22609140,
+    "sha256": "973267ce35fd98daa4e550afb6f640280396735ac801864e9401b90490c03620",
+    "duration": 232.513016,
+    "parts": [
+      "album-transfer/36/000.part",
+      "album-transfer/36/001.part",
+      "album-transfer/36/002.part",
+      "album-transfer/36/003.part"
+    ]
+  },
+  {
+    "slot": 38,
+    "filename": "38 - Gimmie Gimmie Ball.flac",
+    "size_bytes": 23446192,
+    "sha256": "228522c80723b64a7892fa2b787f9ccb12cc19db2091ef0621340dcd1fd5d0e5",
+    "duration": 266.797279,
+    "parts": [
+      "album-transfer/38/000.part",
+      "album-transfer/38/001.part",
+      "album-transfer/38/002.part",
+      "album-transfer/38/003.part"
+    ]
+  },
+  {
+    "slot": 40,
+    "filename": "40 - Golden Rhapsody Reprise.flac",
+    "size_bytes": 24032517,
+    "sha256": "d6cf25b320a70c037f661b90fd0f66dafaa2797e4be4849ee702e061bbe7aab0",
+    "duration": 271.11619,
+    "parts": [
+      "album-transfer/40/000.part",
+      "album-transfer/40/001.part",
+      "album-transfer/40/002.part",
+      "album-transfer/40/003.part"
+    ]
+  },
+  {
+    "slot": 42,
+    "filename": "42 - Chasing Treats Reprise.flac",
+    "size_bytes": 13927403,
+    "sha256": "429968b116de3e8206a5a38940ecfc1aecf26cb470e910d16f95e60242ea33dd",
+    "duration": 123.599819,
+    "parts": [
+      "album-transfer/42/000.part",
+      "album-transfer/42/001.part",
+      "album-transfer/42/002.part"
+    ]
+  }
+]
