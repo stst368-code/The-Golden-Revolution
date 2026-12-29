@@ -1,0 +1,50 @@
+name: Assemble album masters once
+on:
+  push:
+    branches: [album-media-transfer]
+    paths: [album-transfer-manifest.json]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: transfer
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: release
+      - name: Verify and assemble lossless media
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          t=Path('transfer')
+          root=Path('release')
+          entries=json.loads((t/'album-transfer-manifest.json').read_text())
+          for entry in entries:
+              dest=root/'media'/entry['filename']
+              if dest.exists() or Path(entry['filename']).name!=entry['filename']: raise ValueError('Unexpected destination')
+              data=b''.join((t/p).read_bytes() for p in entry['parts'])
+              if len(data)!=entry['size_bytes'] or hashlib.sha256(data).hexdigest()!=entry['sha256'] or data[:4]!=b'fLaC': raise ValueError('Verification failed')
+              dest.write_bytes(data)
+          p=root/'album.js'
+          album=json.loads(p.read_text(encoding='utf8').split('=',1)[1].strip().removesuffix(';'))
+          for e in entries:
+              track=album['tracks'][e['slot']-1]
+              assert track['audio']=='media/'+e['filename']
+              track['available']=True
+              track['duration']=e['duration']
+          p.write_text('window.ALBUM = '+json.dumps(album,ensure_ascii=False,indent=2)+';\n',encoding='utf8')
+          PY
+      - name: Prepare verified album commit
+        working-directory: release
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media album.js
+          git commit -m "Add verified lossless album recordings"
+          git push origin HEAD:refs/heads/album-media-ready
