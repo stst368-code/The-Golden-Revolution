@@ -14,3 +14,10 @@
 @keyframes side-blink{0%,100%{opacity:1}50%{opacity:0}}
 @media(max-width:420px){.track-row.song-row{grid-template-columns:minmax(0,1fr) repeat(2,40px)}}
 @media(prefers-reduced-motion:reduce){.side-toggle.active-side span{animation:none}.liner .side-toggle.active-side{outline:1px solid var(--gold);outline-offset:-1px}}
+
+.controls #shuffle{display:flex;align-items:center;justify-content:center;gap:4px;min-width:48px;padding:10px 9px;color:var(--muted)}
+.controls #shuffle[data-mode="1"],.controls #shuffle[data-mode="2"]{color:var(--gold);border-color:var(--gold);background:#e3b86c18}
+#shuffleScope{font-size:10px;font-weight:600;line-height:1}
+#shuffleScope:empty{display:none}
+#downloadAlbum:disabled{cursor:wait;opacity:.7}
+@media(max-width:450px){.controls{gap:7px}.controls button{padding:8px 10px}.controls #shuffle{min-width:42px;padding:8px 6px}.volume{width:58px;margin-left:0}nav{gap:5px}nav button{padding:8px 10px!important;font-size:14px!important}}

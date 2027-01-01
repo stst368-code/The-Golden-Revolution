@@ -59,3 +59,16 @@ The standalone `tools/align.py` CLI uses the existing local WhisperX / Demucs al
 
 Preview locally with `python -m http.server 8000` and open http://localhost:8000. GitHub Pages may be enabled from the main branch root when ready. No R2 or Studio integration.
 
+
+## Album download and shuffle
+
+Download album builds a ZIP from the current manifests, with numbered primary
+songs in the root and available alternate recordings under `B/` and `C/`.
+It excludes narration; the source media are included without another encode.
+On supported browsers the ZIP streams directly to a file, otherwise a Blob is
+downloaded. The shuffle control cycles from sequential to current-side shuffle
+to all-side shuffle and back to sequential; shuffle never queues narration.
+
+Run `node --test tools/test_b_sides.mjs tools/test_album_download.mjs` to test
+playback and ZIP generation. With all audio files checked out, set
+`FULL_ALBUM_TEST=1` to verify the generated archive byte-for-byte.
