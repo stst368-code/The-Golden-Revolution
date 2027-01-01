@@ -18,10 +18,11 @@ function player(){
  Object.assign(audio,{paused:true,currentTime:0,duration:NaN,load(){this.currentTime=0},pause(){this.paused=true;this.onpause?.()},play(){this.paused=false;this.onplay?.();return Promise.resolve()}});
  const window={},document={getElementById:get,createElement:node,createTextNode:s=>({textContent:s}),querySelector:()=>node('h1')};
  const context={window,document,requestAnimationFrame:()=>1,console};
- for(const script of ['album.js','b-sides.js','player.js'])runInNewContext(read(script),context,{filename:script});
+ for(const script of ['album.js','b-sides.js','c-sides.js','player.js'])runInNewContext(read(script),context,{filename:script});
  const rows=()=>get('tracks').children;
  const b=seq=>rows()[seq*2-1].children[1];
- return {window,get,audio,rows,b};
+ const c=seq=>rows()[seq*2-1].children[2];
+ return {window,get,audio,rows,b,c};
 }
 
 test('exact eighteen B-side files, UID mapping, checksums and independent lyrics',()=>{
@@ -41,12 +42,13 @@ test('exact eighteen B-side files, UID mapping, checksums and independent lyrics
  assert.notEqual(sides[19].lyrics,window.ALBUM.tracks[37].lyrics);
 });
 
-test('21 square-control positions, missing variants disabled, main sequence unchanged',()=>{
+test('21 paired-control positions, missing variants disabled, main sequence unchanged',()=>{
  const p=player();
  assert.equal(p.rows().length,42);
- assert.equal(p.rows().filter(r=>r.children.length===2).length,21);
- assert.equal(p.rows().filter(r=>r.children.length===2&&!r.children[1].disabled).length,18);
+ assert.equal(p.rows().filter(r=>r.children.length===3).length,21);
+ assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[1].disabled).length,18);
  assert.equal(p.b(10).disabled,true);
+ assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[2].disabled).length,1);
  assert.equal(decodeURI(p.audio.src),'media/1 - Intro.wav');
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[1].audio);
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[2].audio);
@@ -78,4 +80,23 @@ test('B-side last song completes without accidentally switching to A-side',()=>{
  p.audio.onended();assert.equal(p.get('status').textContent,'Album complete');
  assert.equal(decodeURI(p.audio.src),'media/b-sides/21.opus');
  p.b(21).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[41].audio);
+});
+
+test('C-side exact UID, media checksum, independent lyrics, and mode transitions',()=>{
+ const p=player(),sides=p.window.ALBUM_C_SIDES,v=sides[15];
+ assert.deepEqual(Object.keys(sides),['15']);
+ assert.equal(v.uid,'0cd14775a73c62d6d82583edcb60874f53eca4db896146860e16fad5be2aaa9d');
+ assert.equal(v.title,p.window.ALBUM.tracks[29].title);
+ assert.equal(createHash('sha256').update(readFileSync(new URL('../'+v.audio,import.meta.url))).digest('hex'),v.media_sha256);
+ assert.ok(v.lyrics.length>0);
+ p.b(15).onclick();p.c(15).onclick();
+ assert.equal(decodeURI(p.audio.src),'media/c-sides/15.opus');
+ assert.equal(p.c(15).attrs['aria-pressed'],'true');
+ assert.equal(p.b(15).attrs['aria-pressed'],'false');
+ assert.equal(p.get('lyrics').children[0].textContent,v.lyrics);
+ assert.equal(p.get('next').disabled,true);assert.equal(p.get('prev').disabled,true);
+ p.audio.onended();assert.equal(p.get('status').textContent,'Album complete');
+ assert.equal(decodeURI(p.audio.src),v.audio);
+ p.b(15).onclick();assert.equal(decodeURI(p.audio.src),'media/b-sides/15.opus');
+ p.c(15).onclick();p.c(15).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[29].audio);
 });
