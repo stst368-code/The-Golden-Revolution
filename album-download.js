@@ -11,9 +11,10 @@ function archiveEntries(album,b,c){
   const number=String(++sequence).padStart(2,'0'),title=song.title.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_');
   for(const [prefix,track] of [['',song],['B/',b[sequence]],['C/',c[sequence]]]){
    if(!track?.available||!track.audio||track.title!==song.title)continue;
-   const extension=track.audio.split('.').pop().match(/^[a-z0-9]+$/i)?.[0];
+   const downloadAudio=track.downloadAudio||track.audio;
+   const extension=downloadAudio.split('.').pop().match(/^[a-z0-9]+$/i)?.[0];
    if(!extension)throw Error('Unsupported audio filename');
-   entries.push({name:prefix+number+' - '+title+'.'+extension,audio:track.audio});
+   entries.push({name:prefix+number+' - '+title+'.'+extension,audio:downloadAudio,parts:track.downloadParts,cacheVersion:track.cacheVersion});
   }
  }
  return entries.sort((a,b)=>a.name.localeCompare(b.name,'en'));
@@ -26,13 +27,15 @@ async function writeZip(entries,write,fetchAudio,onProgress=()=>{}){
  for(let i=0;i<entries.length;i++){
   const entry=entries[i],name=encoder.encode(entry.name),headerOffset=offset;
   onProgress(i,entries.length);
-  const response=await fetchAudio(entry.audio);
-  if(!response.ok||!response.body)throw Error('Could not download '+entry.name);
   await emit(bytes(30,v=>{u32(v,0,0x04034b50);u16(v,4,20);u16(v,6,0x808);u16(v,12,33);u16(v,26,name.length);}));
   await emit(name);
   let size=0,crc=0xffffffff;
-  const reader=response.body.getReader();
-  try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;crc=crc32(crc,value);await emit(value);}}finally{reader.releaseLock();}
+  for(const part of entry.parts||[entry.audio]){
+   const response=await fetchAudio(part,entry.cacheVersion);
+   if(!response.ok||!response.body)throw Error('Could not download '+entry.name);
+   const reader=response.body.getReader();
+   try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;crc=crc32(crc,value);await emit(value);}}finally{reader.releaseLock();}
+  }
   crc=(crc^0xffffffff)>>>0;
   await emit(bytes(16,v=>{u32(v,0,0x08074b50);u32(v,4,crc);u32(v,8,size);u32(v,12,size);}));
   central.push(bytes(46,v=>{u32(v,0,0x02014b50);u16(v,4,20);u16(v,6,20);u16(v,8,0x808);u16(v,14,33);u32(v,16,crc);u32(v,20,size);u32(v,24,size);u16(v,28,name.length);u32(v,42,headerOffset);}),name);
@@ -58,7 +61,7 @@ button.onclick=async()=>{
    catch(e){if(e.name==='AbortError')return;if(e.name!=='SecurityError'&&e.name!=='NotSupportedError')throw e;}
   }
   const chunks=[];
-  await writeZip(entries,writer?chunk=>writer.write(chunk):chunk=>{chunks.push(new Blob([chunk]));},path=>fetch(encodeURI(path)),(done,total)=>{button.textContent='Downloading '+done+'/'+total;});
+  await writeZip(entries,writer?chunk=>writer.write(chunk):chunk=>{chunks.push(new Blob([chunk]));},(path,version)=>fetch(encodeURI(path)+(version?"?v="+encodeURIComponent(version):"")),(done,total)=>{button.textContent='Downloading '+done+'/'+total;});
   if(writer){await writer.close();writer=null;}
   else{const url=URL.createObjectURL(new Blob(chunks,{type:'application/zip'})),a=document.createElement('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
   button.textContent='Download album';

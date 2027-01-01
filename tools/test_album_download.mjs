@@ -9,14 +9,15 @@ const window={},document={getElementById:()=>null};
 const context={window,document,TextEncoder,Uint8Array,Uint32Array,DataView};
 for(const name of ['album.js','b-sides.js','c-sides.js','album-download.js'])runInNewContext(readFileSync(new URL('../'+name,import.meta.url),'utf8'),context);
 const {archiveEntries,writeZip}=window.AlbumDownload;
-test('download contains 21 primary, 20 B, 7 C, no voice clips',()=>{
+test('download contains 21 primary, 21 B, 9 C, no voice clips',()=>{
  const entries=archiveEntries(window.ALBUM,window.ALBUM_B_SIDES,window.ALBUM_C_SIDES);
- assert.equal(entries.length,48);
+ assert.equal(entries.length,51);
  assert.equal(entries.filter(e=>!e.name.includes('/')).length,21);
- assert.equal(entries.filter(e=>e.name.startsWith('B/')).length,20);
- assert.equal(entries.filter(e=>e.name.startsWith('C/')).length,7);
+ assert.equal(entries.filter(e=>e.name.startsWith('B/')).length,21);
+ assert.equal(entries.filter(e=>e.name.startsWith('C/')).length,9);
  assert.ok(entries.every(e=>!e.audio.endsWith('.wav')));
- assert.equal(new Set(entries.map(e=>e.name)).size,48);
+ const dog=entries.find(e=>e.name==='02 - Dogtushya.flac');assert.equal(dog.parts.length,6);assert.equal(dog.audio,'media/4 - Dogtushya.flac');
+ assert.equal(new Set(entries.map(e=>e.name)).size,51);
 });
 test('streamed ZIP opens with an independent unzip implementation and has correct contents',async()=>{
  const entries=[{name:'01 - Primary.flac',audio:'main'},{name:'B/01 - Primary.opus',audio:'b'},{name:'C/02 - Café.opus',audio:'c'}];
@@ -47,10 +48,15 @@ test('full actual album ZIP has all recordings byte-for-byte', {skip:!process.en
   const check=spawnSync('python',['-c',`import sys,zipfile,json,hashlib,os
 with zipfile.ZipFile(sys.argv[1]) as z:
  entries=json.loads(sys.argv[2])
- assert len(entries)==len(z.namelist())==48
+ assert len(entries)==len(z.namelist())==51
  for e in entries:
-  with z.open(e["name"]) as f,open(os.path.join(sys.argv[3],e["audio"]),"rb") as src:
-   assert hashlib.file_digest(f,"sha256").digest()==hashlib.file_digest(src,"sha256").digest(),e["name"]
+  with z.open(e["name"]) as f:
+   digest=hashlib.sha256()
+   for part in e.get("parts") or [e["audio"]]:
+    with open(os.path.join(sys.argv[3],part),"rb") as src:
+     for chunk in iter(lambda:src.read(1024*1024),b""): digest.update(chunk)
+   assert hashlib.file_digest(f,"sha256").digest()==digest.digest(),e["name"]
+   if e.get("parts"): assert digest.hexdigest()=="1935a747e86f59933141ca969fd15a47f8aa48622307d3a317b8238bff6f132b"
  print("Verified ZIP:",len(entries),"recordings",os.path.getsize(sys.argv[1]),"bytes")
 `,zip,JSON.stringify(entries),root],{encoding:'utf8'});
   assert.equal(check.status,0,check.stderr);console.log(check.stdout.trim());
