@@ -25,9 +25,9 @@ function player(){
  return {window,get,audio,rows,b,c};
 }
 
-test('exact eighteen B-side files, UID mapping, checksums and independent lyrics',()=>{
+test('exact twenty B-side files, UID mapping, checksums and independent lyrics',()=>{
  const {window}=player(),sides=window.ALBUM_B_SIDES;
- assert.deepEqual(Object.keys(sides).map(Number),[1,2,3,4,5,6,7,8,9,12,14,15,16,17,18,19,20,21]);
+ assert.deepEqual(Object.keys(sides).map(Number),[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,21]);
  const uids=new Set();
  for(const [seq,t] of Object.entries(sides)){
   assert.equal(t.title,window.ALBUM.tracks[Number(seq)*2-1].title);
@@ -37,7 +37,7 @@ test('exact eighteen B-side files, UID mapping, checksums and independent lyrics
   assert.equal(createHash('sha256').update(file).digest('hex'),t.media_sha256);
   for(const w of t.words)if(w.start!==null)assert.ok(w.start>=0&&w.start<w.end&&w.end<=t.duration+.05);
  }
- assert.equal(uids.size,18);
+ assert.equal(uids.size,20);
  assert.ok(Object.values(sides).filter(t=>t.words.length).length>=4);
  assert.notEqual(sides[19].lyrics,window.ALBUM.tracks[37].lyrics);
 });
@@ -46,9 +46,9 @@ test('21 paired-control positions, missing variants disabled, main sequence unch
  const p=player();
  assert.equal(p.rows().length,42);
  assert.equal(p.rows().filter(r=>r.children.length===3).length,21);
- assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[1].disabled).length,18);
- assert.equal(p.b(10).disabled,true);
- assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[2].disabled).length,1);
+ assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[1].disabled).length,20);
+ assert.equal(p.b(13).disabled,true);
+ assert.equal(p.rows().filter(r=>r.children.length===3&&!r.children[2].disabled).length,7);
  assert.equal(decodeURI(p.audio.src),'media/1 - Intro.wav');
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[1].audio);
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[2].audio);
@@ -71,9 +71,9 @@ test('B-mode switches, plays next available B-side, uses independent lyrics, and
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[8].audio);
 });
 
-test('B-side sequence skips the three unavailable songs',()=>{
- const p=player();p.b(9).onclick();p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/12.opus');
- p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/14.opus');
+test('B-side sequence skips unavailable song 13',()=>{
+ const p=player();p.b(12).onclick();p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/14.opus');
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/15.opus');
 });
 test('B-side last song completes without accidentally switching to A-side',()=>{
  const p=player();p.b(21).onclick();assert.equal(p.get('next').disabled,true);
@@ -84,7 +84,8 @@ test('B-side last song completes without accidentally switching to A-side',()=>{
 
 test('C-side exact UID, media checksum, independent lyrics, and mode transitions',()=>{
  const p=player(),sides=p.window.ALBUM_C_SIDES,v=sides[15];
- assert.deepEqual(Object.keys(sides),['15']);
+ assert.deepEqual(Object.keys(sides),['1','2','9','10','15','19','20']);
+ for(const t of Object.values(sides)){assert.equal(createHash('sha256').update(readFileSync(new URL('../'+t.audio,import.meta.url))).digest('hex'),t.media_sha256);assert.ok(t.lyrics.length>0);}
  assert.equal(v.uid,'0cd14775a73c62d6d82583edcb60874f53eca4db896146860e16fad5be2aaa9d');
  assert.equal(v.title,p.window.ALBUM.tracks[29].title);
  assert.equal(createHash('sha256').update(readFileSync(new URL('../'+v.audio,import.meta.url))).digest('hex'),v.media_sha256);
@@ -94,9 +95,38 @@ test('C-side exact UID, media checksum, independent lyrics, and mode transitions
  assert.equal(p.c(15).attrs['aria-pressed'],'true');
  assert.equal(p.b(15).attrs['aria-pressed'],'false');
  assert.equal(p.get('lyrics').children[0].textContent,v.lyrics);
- assert.equal(p.get('next').disabled,true);assert.equal(p.get('prev').disabled,true);
+ assert.equal(p.get('next').disabled,false);assert.equal(p.get('prev').disabled,false);
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/c-sides/19.opus');
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/c-sides/20.opus');
  p.audio.onended();assert.equal(p.get('status').textContent,'Album complete');
- assert.equal(decodeURI(p.audio.src),v.audio);
  p.b(15).onclick();assert.equal(decodeURI(p.audio.src),'media/b-sides/15.opus');
  p.c(15).onclick();p.c(15).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[29].audio);
+});
+
+
+test('A shuffle skips narration, plays every primary song once before reshuffling',()=>{
+ const p=player();p.get('shuffle').onclick();
+ assert.equal(p.get('shuffle').attrs['data-mode'],'1');
+ assert.equal(p.get('shuffleScope').textContent,'A');
+ const primary=new Set(p.window.ALBUM.tracks.filter(t=>t.kind==='song').map(t=>t.audio));
+ const seen=new Set();
+ for(let i=0;i<21;i++){const src=decodeURI(p.audio.src);assert.ok(primary.has(src));assert.ok(!seen.has(src));seen.add(src);if(i<20)p.audio.onended();}
+ assert.equal(seen.size,21);
+ const last=decodeURI(p.audio.src);p.audio.onended();assert.notEqual(decodeURI(p.audio.src),last);
+});
+
+test('B and C shuffle stay within selected side; all shuffle covers every variant, then sequential resumes',()=>{
+ const p=player();p.b(10).onclick();p.get('shuffle').onclick();
+ const seenB=new Set();for(let i=0;i<20;i++){const src=decodeURI(p.audio.src);assert.match(src,/media\/b-sides\//);assert.ok(!seenB.has(src));seenB.add(src);if(i<19)p.audio.onended();}
+ p.c(10).onclick();assert.equal(p.get('shuffleScope').textContent,'C');
+ const seenC=new Set();for(let i=0;i<7;i++){const src=decodeURI(p.audio.src);assert.match(src,/media\/c-sides\//);assert.ok(!seenC.has(src));seenC.add(src);if(i<6)p.audio.onended();}
+ p.get('shuffle').onclick();assert.equal(p.get('shuffleScope').textContent,'ABC');
+ const expected=new Set([...p.window.ALBUM.tracks.filter(t=>t.kind==='song'),...Object.values(p.window.ALBUM_B_SIDES),...Object.values(p.window.ALBUM_C_SIDES)].map(t=>t.audio));
+ const seen=new Set();for(let i=0;i<48;i++){const src=decodeURI(p.audio.src);assert.ok(expected.has(src));assert.ok(!seen.has(src));seen.add(src);if(i<47)p.audio.onended();}
+ assert.equal(seen.size,48);
+ const last=decodeURI(p.audio.src);p.get('prev').onclick();assert.notEqual(decodeURI(p.audio.src),last);p.get('next').onclick();assert.equal(decodeURI(p.audio.src),last);
+ p.get('shuffle').onclick();assert.equal(p.get('shuffle').attrs['data-mode'],'0');
+ p.c(1).onclick(); // select C or toggle back if already in C
+ if(!decodeURI(p.audio.src).includes('c-sides'))p.c(1).onclick();
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/c-sides/02.opus');
 });
