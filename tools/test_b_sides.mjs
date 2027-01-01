@@ -1,0 +1,77 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {runInNewContext} from 'node:vm';
+
+const read = name => readFileSync(new URL('../'+name,import.meta.url),'utf8');
+function node(tag='div'){
+ const n={tag,children:[],attrs:{},textContent:'',hidden:false,disabled:false,style:{},
+  classList:{toggle(){}},append(...xs){this.children.push(...xs)},replaceChildren(...xs){this.children=xs},
+  setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this[k];delete this.attrs[k]},scrollIntoView(){}};
+ return n;
+}
+
+function player(){
+ const elements=new Map(),get=id=>{if(!elements.has(id))elements.set(id,node());return elements.get(id)};
+ const audio=get('audio');
+ Object.assign(audio,{paused:true,currentTime:0,duration:NaN,load(){this.currentTime=0},pause(){this.paused=true;this.onpause?.()},play(){this.paused=false;this.onplay?.();return Promise.resolve()}});
+ const window={},document={getElementById:get,createElement:node,createTextNode:s=>({textContent:s}),querySelector:()=>node('h1')};
+ const context={window,document,requestAnimationFrame:()=>1,console};
+ for(const script of ['album.js','b-sides.js','player.js'])runInNewContext(read(script),context,{filename:script});
+ const rows=()=>get('tracks').children;
+ const b=seq=>rows()[seq*2-1].children[1];
+ return {window,get,audio,rows,b};
+}
+
+test('exact fourteen B-side files, UID mapping, checksums and independent lyrics',()=>{
+ const {window}=player(),sides=window.ALBUM_B_SIDES;
+ assert.deepEqual(Object.keys(sides).map(Number),[1,2,3,4,8,12,14,15,16,17,18,19,20,21]);
+ const uids=new Set();
+ for(const [seq,t] of Object.entries(sides)){
+  assert.equal(t.title,window.ALBUM.tracks[Number(seq)*2-1].title);
+  assert.match(t.uid,/^[0-9a-f]{64}$/);uids.add(t.uid);
+  assert.ok(t.lyrics.length>0);assert.ok(t.duration>0);
+  const file=readFileSync(new URL('../'+t.audio,import.meta.url));
+  assert.equal(createHash('sha256').update(file).digest('hex'),t.media_sha256);
+  for(const w of t.words)if(w.start!==null)assert.ok(w.start>=0&&w.start<w.end&&w.end<=t.duration+.05);
+ }
+ assert.equal(uids.size,14);
+ assert.ok(Object.values(sides).filter(t=>t.words.length).length>=4);
+ assert.notEqual(sides[19].lyrics,window.ALBUM.tracks[37].lyrics);
+});
+
+test('21 square-control positions, missing variants disabled, main sequence unchanged',()=>{
+ const p=player();
+ assert.equal(p.rows().length,42);
+ assert.equal(p.rows().filter(r=>r.children.length===2).length,21);
+ assert.equal(p.rows().filter(r=>r.children.length===2&&!r.children[1].disabled).length,14);
+ assert.equal(p.b(5).disabled,true);
+ assert.equal(decodeURI(p.audio.src),'media/1 - Intro.wav');
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[1].audio);
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[2].audio);
+});
+
+test('B-mode switches, plays next available B-side, uses independent lyrics, and returns to A',()=>{
+ const p=player();
+ p.b(4).onclick();
+ assert.equal(decodeURI(p.audio.src),'media/b-sides/04.opus');
+ assert.equal(p.b(4).attrs['aria-pressed'],'true');
+ assert.equal(p.b(4).children[0].textContent,'B');
+ assert.ok(!p.get('lyrics').children.some(n=>n.className==='empty'),'no B-side timing notice');
+ p.audio.onended();
+ assert.equal(decodeURI(p.audio.src),'media/b-sides/08.opus');
+ assert.equal(p.b(8).attrs['aria-pressed'],'true');
+ assert.equal(p.b(4).attrs['aria-pressed'],'false');
+ p.get('prev').onclick();assert.equal(decodeURI(p.audio.src),'media/b-sides/04.opus');
+ p.b(4).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[7].audio);
+ assert.equal(p.b(4).attrs['aria-pressed'],'false');
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[8].audio);
+});
+
+test('B-side last song completes without accidentally switching to A-side',()=>{
+ const p=player();p.b(21).onclick();assert.equal(p.get('next').disabled,true);
+ p.audio.onended();assert.equal(p.get('status').textContent,'Album complete');
+ assert.equal(decodeURI(p.audio.src),'media/b-sides/21.opus');
+ p.b(21).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[41].audio);
+});
