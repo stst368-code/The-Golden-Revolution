@@ -77,7 +77,7 @@ $('shuffle').onclick=()=>{
 function select(i,autoplay){
  if(i<0||i>=tracks.length||(side!=='A'&&!sideAt(i)))return;
  index=i;const t=activeTrack();audio.pause();audio.removeAttribute('src');audio.load();
- if(t.available)audio.src=encodeURI(t.audio);
+ if(t.available)audio.src=encodeURI(t.audio)+(t.cacheVersion?"?v="+encodeURIComponent(t.cacheVersion):"");
  $('now').textContent=t.title;$('status').textContent=!t.available?'Awaiting recording':t.kind==='narration'?'Narration':'Track '+songNumbers[i];
  $('play').disabled=!t.available;updateTransport();
  renderTracks();renderLyrics(t);if(t.available){if(autoplay)start();else audio.load();}tick();

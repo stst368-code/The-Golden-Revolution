@@ -72,3 +72,7 @@ to all-side shuffle and back to sequential; shuffle never queues narration.
 Run `node --test tools/test_b_sides.mjs tools/test_album_download.mjs` to test
 playback and ZIP generation. With all audio files checked out, set
 `FULL_ALBUM_TEST=1` to verify the generated archive byte-for-byte.
+
+The replacement Dogtushya primary master is stored in ordered lossless chunks
+under `media/lossless/02/` and is reconstructed byte-for-byte as FLAC in the
+album ZIP. Its streaming copy is `media/a-sides/02.opus`.
