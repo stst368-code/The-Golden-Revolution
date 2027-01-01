@@ -24,9 +24,9 @@ function player(){
  return {window,get,audio,rows,b};
 }
 
-test('exact fourteen B-side files, UID mapping, checksums and independent lyrics',()=>{
+test('exact eighteen B-side files, UID mapping, checksums and independent lyrics',()=>{
  const {window}=player(),sides=window.ALBUM_B_SIDES;
- assert.deepEqual(Object.keys(sides).map(Number),[1,2,3,4,8,12,14,15,16,17,18,19,20,21]);
+ assert.deepEqual(Object.keys(sides).map(Number),[1,2,3,4,5,6,7,8,9,12,14,15,16,17,18,19,20,21]);
  const uids=new Set();
  for(const [seq,t] of Object.entries(sides)){
   assert.equal(t.title,window.ALBUM.tracks[Number(seq)*2-1].title);
@@ -36,7 +36,7 @@ test('exact fourteen B-side files, UID mapping, checksums and independent lyrics
   assert.equal(createHash('sha256').update(file).digest('hex'),t.media_sha256);
   for(const w of t.words)if(w.start!==null)assert.ok(w.start>=0&&w.start<w.end&&w.end<=t.duration+.05);
  }
- assert.equal(uids.size,14);
+ assert.equal(uids.size,18);
  assert.ok(Object.values(sides).filter(t=>t.words.length).length>=4);
  assert.notEqual(sides[19].lyrics,window.ALBUM.tracks[37].lyrics);
 });
@@ -45,8 +45,8 @@ test('21 square-control positions, missing variants disabled, main sequence unch
  const p=player();
  assert.equal(p.rows().length,42);
  assert.equal(p.rows().filter(r=>r.children.length===2).length,21);
- assert.equal(p.rows().filter(r=>r.children.length===2&&!r.children[1].disabled).length,14);
- assert.equal(p.b(5).disabled,true);
+ assert.equal(p.rows().filter(r=>r.children.length===2&&!r.children[1].disabled).length,18);
+ assert.equal(p.b(10).disabled,true);
  assert.equal(decodeURI(p.audio.src),'media/1 - Intro.wav');
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[1].audio);
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[2].audio);
@@ -60,8 +60,8 @@ test('B-mode switches, plays next available B-side, uses independent lyrics, and
  assert.equal(p.b(4).children[0].textContent,'B');
  assert.ok(!p.get('lyrics').children.some(n=>n.className==='empty'),'no B-side timing notice');
  p.audio.onended();
- assert.equal(decodeURI(p.audio.src),'media/b-sides/08.opus');
- assert.equal(p.b(8).attrs['aria-pressed'],'true');
+ assert.equal(decodeURI(p.audio.src),'media/b-sides/05.opus');
+ assert.equal(p.b(5).attrs['aria-pressed'],'true');
  assert.equal(p.b(4).attrs['aria-pressed'],'false');
  p.get('prev').onclick();assert.equal(decodeURI(p.audio.src),'media/b-sides/04.opus');
  p.b(4).onclick();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[7].audio);
@@ -69,6 +69,10 @@ test('B-mode switches, plays next available B-side, uses independent lyrics, and
  p.audio.onended();assert.equal(decodeURI(p.audio.src),p.window.ALBUM.tracks[8].audio);
 });
 
+test('B-side sequence skips the three unavailable songs',()=>{
+ const p=player();p.b(9).onclick();p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/12.opus');
+ p.audio.onended();assert.equal(decodeURI(p.audio.src),'media/b-sides/14.opus');
+});
 test('B-side last song completes without accidentally switching to A-side',()=>{
  const p=player();p.b(21).onclick();assert.equal(p.get('next').disabled,true);
  p.audio.onended();assert.equal(p.get('status').textContent,'Album complete');
