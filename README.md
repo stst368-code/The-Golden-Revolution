@@ -68,6 +68,10 @@ It excludes narration; the source media are included without another encode.
 On supported browsers the ZIP streams directly to a file, otherwise a Blob is
 downloaded. The shuffle control cycles from sequential to current-side shuffle
 to all-side shuffle and back to sequential; shuffle never queues narration.
+The A/B/C controls explicitly select a recording and its side, while the master
+Playing side control switches the album's selected side. Sequential playback
+uses the shared narration on all sides, skipping introductions to unavailable
+alternate recordings. Narration remains excluded from the ZIP.
 
 Run `node --test tools/test_b_sides.mjs tools/test_album_download.mjs` to test
 playback and ZIP generation. With all audio files checked out, set
